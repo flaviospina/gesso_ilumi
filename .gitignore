@@ -1,5 +1,7 @@
 node_modules/
 scratch_*.png
+preview_*.png
+*.zip
 package-lock.json
 package.json
 .env
