@@ -1,0 +1,5 @@
+node_modules/
+scratch_*.png
+package-lock.json
+package.json
+.env
